@@ -23,7 +23,7 @@ nav {
   display: flex; align-items: center; gap: 2rem;
   padding: 0 2.5rem; height: 64px;
   background: rgba(7,9,66,0.85);
-  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(224,200,5,0.15);
   transition: background 0.3s;
 }
